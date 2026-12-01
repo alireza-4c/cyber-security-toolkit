@@ -1,0 +1,21 @@
+name: Python tools
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  port-scanner-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        working-directory: network-monitoring-toolkit/port-scanner
+        run: python -m unittest -v
+      - name: Compile Python source
+        run: python -m compileall -q network-monitoring-toolkit/port-scanner
