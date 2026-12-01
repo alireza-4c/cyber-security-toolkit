@@ -1,5 +1,11 @@
 # Network Monitoring Toolkit
 
-Planned home for network diagnostics, monitoring integrations, and troubleshooting utilities.
+Practical network diagnostics and troubleshooting utilities for administrators, students, and authorized security testers.
 
-Tools will document supported platforms, network access requirements, data collected, and whether they make configuration changes. No scripts have been published in this folder yet.
+## Published tools
+
+- [TCP Port Scanner](port-scanner/) — a Python TCP connect scanner for one explicitly selected host, with port ranges, bounded concurrency, documentation, and unit tests.
+
+## Safety
+
+Use these utilities only on systems and networks you own or are explicitly authorized to assess. Each tool documents its scope, network behavior, limitations, and safe lab examples.
