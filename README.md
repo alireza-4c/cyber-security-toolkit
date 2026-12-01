@@ -1,0 +1,37 @@
+# Cyber Security Toolkit
+
+A curated collection of practical tools, scripts, labs, and learning notes for cybersecurity, network administration, and web security.
+
+**Maintainer:** [@alireza-4c](https://github.com/alireza-4c)
+
+## Scope
+
+This repository is intended for learning, defensive security, authorized testing, and responsible research.
+
+- **Linux Security Toolkit** — system hardening, auditing, and administration helpers.
+- **Network Monitoring Toolkit** — diagnostics, monitoring, and troubleshooting utilities.
+- **Web Security Toolkit** — web security checks and defensive testing helpers.
+- **Cybersecurity Labs** — isolated, intentionally vulnerable practice environments and walkthroughs.
+- **Cybersecurity Notes** — structured notes and command references.
+- **Python & Termux Tools** — small automation utilities and mobile-terminal helpers.
+- **CiscoPanel Clean** — a future, independently reviewed and sanitized release; not included yet.
+
+## Repository status
+
+This repository currently contains the project structure and contribution/security guidance. Individual tools will be added after review for correctness, licensing, safe defaults, and removal of secrets or private operational data.
+
+## Safety and authorization
+
+Only use tools against systems you own or have explicit permission to assess. Do not use this repository to access, disrupt, or exfiltrate data from systems without authorization. Review each tool's documentation and test in an isolated lab before use.
+
+## Getting started
+
+Browse the folders above. Each project folder will include its own README with prerequisites, installation, usage examples, limitations, and safety notes before code is published.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues should be reported privately as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+Unless a subfolder states otherwise, this repository is distributed under the MIT License. See [LICENSE](LICENSE).
