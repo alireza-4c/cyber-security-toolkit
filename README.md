@@ -6,8 +6,6 @@ A curated collection of practical tools, scripts, labs, and learning notes for c
 
 ## Scope
 
-This repository is intended for learning, defensive security, authorized testing, and responsible research.
-
 - **Linux Security Toolkit** — system hardening, auditing, and administration helpers.
 - **Network Monitoring Toolkit** — diagnostics, monitoring, and troubleshooting utilities.
 - **Web Security Toolkit** — web security checks and defensive testing helpers.
@@ -16,9 +14,13 @@ This repository is intended for learning, defensive security, authorized testing
 - **Python & Termux Tools** — small automation utilities and mobile-terminal helpers.
 - **CiscoPanel Clean** — a future, independently reviewed and sanitized release; not included yet.
 
-## Repository status
+## Published projects
 
-This repository currently contains the project structure and contribution/security guidance. Individual tools will be added after review for correctness, licensing, safe defaults, and removal of secrets or private operational data.
+| Project | Description | Status |
+|---|---|---|
+| [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Python TCP connect scanner for one authorized host, with port ranges, bounded concurrency, documentation, and parser tests. | Published |
+
+New practical network/security projects will be added regularly. Each project should include source, usage instructions, limitations, and safety guidance.
 
 ## Safety and authorization
 
@@ -26,7 +28,7 @@ Only use tools against systems you own or have explicit permission to assess. Do
 
 ## Getting started
 
-Browse the folders above. Each project folder will include its own README with prerequisites, installation, usage examples, limitations, and safety notes before code is published.
+Browse the folders above. Each project folder includes its own README with prerequisites, installation, usage examples, limitations, and safety notes.
 
 ## Contributing
 
