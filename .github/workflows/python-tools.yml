@@ -7,15 +7,18 @@ on:
     branches: [main]
 
 jobs:
-  port-scanner-tests:
+  python-tool-tests:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run unit tests
+      - name: Run TCP port scanner tests
         working-directory: network-monitoring-toolkit/port-scanner
         run: python -m unittest -v
-      - name: Compile Python source
-        run: python -m compileall -q network-monitoring-toolkit/port-scanner
+      - name: Run HTTP header audit tests
+        working-directory: web-security-toolkit/http-header-audit
+        run: python -m unittest -v
+      - name: Compile Python tools
+        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit
