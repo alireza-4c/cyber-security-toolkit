@@ -19,6 +19,7 @@ A curated collection of practical tools, scripts, labs, and learning notes for c
 | Project | Description | Status |
 |---|---|---|
 | [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Python TCP connect scanner for one authorized host, with port ranges, bounded concurrency, documentation, and parser tests. | Published |
+| [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Passive, single-URL HEAD check for common browser security headers and cookie attributes; standard library only, no redirect following. | Published |
 
 New practical network/security projects will be added regularly. Each project should include source, usage instructions, limitations, and safety guidance.
 
