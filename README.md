@@ -10,18 +10,20 @@ A curated collection of practical tools, scripts, labs, and learning notes for c
 - **Network Monitoring Toolkit** — diagnostics, monitoring, and troubleshooting utilities.
 - **Web Security Toolkit** — web security checks and defensive testing helpers.
 - **Cybersecurity Labs** — isolated, intentionally vulnerable practice environments and walkthroughs.
+- **CVE Reports** — Persian technical analyses of important CVEs, affected versions, root-cause context, and remediation guidance.
 - **Cybersecurity Notes** — structured notes and command references.
 - **Python & Termux Tools** — small automation utilities and mobile-terminal helpers.
 - **CiscoPanel Clean** — a future, independently reviewed and sanitized release; not included yet.
 
-## Published projects
+## Published projects and reports
 
-| Project | Description | Status |
+| Project / Report | Description | Status |
 |---|---|---|
 | [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Python TCP connect scanner for one authorized host, with port ranges, bounded concurrency, documentation, and parser tests. | Published |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Passive, single-URL HEAD check for common browser security headers and cookie attributes; standard library only, no redirect following. | Published |
+| [CVE-2026-140409 — ZITADEL Login V2](cve-reports/CVE-2026-140409/) | Persian analysis of an unauthenticated internal-function exposure, affected versions, impact, safe checks, and patch guidance. | Published |
 
-New practical network/security projects will be added regularly. Each project should include source, usage instructions, limitations, and safety guidance.
+New practical network/security projects and verified CVE reports will be added regularly. Each report should distinguish confirmed facts from unknown implementation details and link to primary sources.
 
 ## Safety and authorization
 
@@ -29,7 +31,7 @@ Only use tools against systems you own or have explicit permission to assess. Do
 
 ## Getting started
 
-Browse the folders above. Each project folder includes its own README with prerequisites, installation, usage examples, limitations, and safety notes.
+Browse the folders above. Each project folder includes its own README with prerequisites, installation, usage examples, limitations, and safety notes. CVE reports include affected versions, impact, safe verification guidance, and vendor remediation references.
 
 ## Contributing
 
