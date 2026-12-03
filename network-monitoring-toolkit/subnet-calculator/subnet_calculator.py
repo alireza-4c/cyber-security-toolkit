@@ -9,9 +9,16 @@ import sys
 def calculate(cidr: str, strict: bool = False) -> dict:
     """Return subnet facts for an IPv4 or IPv6 network."""
     network = ipaddress.ip_network(cidr, strict=strict)
-    hosts = network.hosts()
-    first = next(hosts, None)
-    last = next(reversed(network.hosts()), None)
+    if network.version == 4:
+        if network.prefixlen < 31:
+            first = network.network_address + 1
+            last = network.broadcast_address - 1
+        else:
+            first = network.network_address
+            last = network.broadcast_address
+    else:
+        first = network.network_address if network.prefixlen >= 127 else network.network_address + 1
+        last = network.broadcast_address
     result = {
         "input": cidr,
         "network": str(network),
