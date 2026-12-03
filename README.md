@@ -21,7 +21,7 @@ A curated collection of practical tools, scripts, labs, and learning notes for c
 |---|---|---|
 | [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/) | Offline IPv4/IPv6 CIDR calculator with JSON output and unit tests; standard library only. | Published |\n| [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Python TCP connect scanner for one authorized host, with port ranges, bounded concurrency, documentation, and parser tests. | Published |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Passive, single-URL HEAD check for common browser security headers and cookie attributes; standard library only, no redirect following. | Published |
-| [CVE-2026-140409 — ZITADEL Login V2](cve-reports/CVE-2026-140409/) | Persian analysis of an unauthenticated internal-function exposure, affected versions, impact, safe checks, and patch guidance. | Published |
+| [CVE-2026-140409 — ZITADEL Login V2](cve-reports/CVE-2026-140409/) | Persian analysis of an unauthenticated internal-function exposure, affected versions, impact, safe checks, and patch guidance. | Published |\n| [CVE-2026-142505 — CyberPanel](cve-reports/CVE-2026-142505/) | گزارش فارسی نقص کنترل دسترسی در زمان‌بندی پشتیبان‌گیری WordPress، اثر بین tenantها و راهنمای اصلاح امن. | Published |
 
 New practical network/security projects and verified CVE reports will be added regularly. Each report should distinguish confirmed facts from unknown implementation details and link to primary sources.
 
