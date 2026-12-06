@@ -1,9 +1,21 @@
 # Web Security Toolkit
 
-A collection of small, defensive web application checks and authorized testing helpers.
+Small, defensive web application checks and authorized testing helpers.
 
 ## Published tools
 
-- [HTTP Security Header Audit](http-header-audit/) — checks common HTTP response security headers and cookie attributes with one HEAD request to one URL. Uses only Python's standard library; includes offline unit tests.
+| Tool | Purpose | Scope |
+|---|---|---|
+| [HTTP Security Header Audit](http-header-audit/) | Reviews common HTTP response security headers and cookie attributes | One explicitly supplied URL; a passive HEAD request; no crawling or redirect following |
 
-Use tools only on applications you own or are explicitly authorized to assess. Read each tool's scope limitations and safety notes before running it. The HTTP header audit does not crawl, follow redirects, download response bodies, or scan multiple hosts.
+## Assessment principles
+
+- Prefer passive checks and safe HTTP methods.
+- Make the target and request behavior explicit.
+- Do not follow redirects or expand scope silently.
+- Explain missing headers in context; a missing header is not automatically proof of an exploitable vulnerability.
+- Keep output reproducible and document limitations.
+
+## Safety
+
+Use these tools only against applications you own or are explicitly authorized to assess. Read each tool's README before execution. This toolkit is intended for defensive review and does not replace application-specific threat modeling or a full security assessment.
