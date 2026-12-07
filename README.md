@@ -49,7 +49,7 @@ The emphasis is on **clear scope, safe defaults, reproducible behavior, and usef
 
 Start here: [Network Monitoring Toolkit](network-monitoring-toolkit/)
 
-### Web application security
+### Linux security\n\n| Project | What it does |\n|---|---|\n| [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Performs read-only baseline checks on one sshd_config file; does not expand Include or Match rules | Python · standard library |\n\n### Web application security
 
 | Project | What it does |
 |---|---|
