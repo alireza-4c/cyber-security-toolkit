@@ -1,74 +1,63 @@
 # OpenSSH Server Configuration Auditor
 
-A small, read-only Python utility that checks one `sshd_config` file against a practical hardening baseline.
+A read-only Python utility for checking selected hardening settings in the **global section** of an OpenSSH `sshd_config` file.
 
-## Features
+## What it checks
 
-- Checks root login, empty-password authentication, password authentication, keyboard-interactive authentication, X11 forwarding, TCP forwarding, authentication-attempt limits, login grace time, and idle-session keepalives.
-- Prints human-readable findings or JSON.
-- Uses only the Python standard library.
-- Does not connect to a server, change configuration, restart services, or execute shell commands.
+- `PermitRootLogin`, `PasswordAuthentication`, `PermitEmptyPasswords`
+- `PubkeyAuthentication`, `X11Forwarding`
+- `MaxAuthTries`, `LoginGraceTime`
+- `ClientAliveInterval`, `ClientAliveCountMax`
 
-## Requirements
+Missing directives are reported as `REVIEW`, not silently treated as secure defaults. The tool uses only the Python standard library and does not modify configuration, restart services, open sockets, or connect to a target.
 
-- Python 3.9+
-- Read access to the configuration file being inspected
+## Requirements and usage
 
-## Usage
-
-Inspect the default configuration path:
+Python 3.9+.
 
 ```bash
-python3 ssh_config_auditor.py
+# Audit the default /etc/ssh/sshd_config
+python3 audit_sshd_config.py
+
+# Audit a supplied configuration file
+python3 audit_sshd_config.py ./sshd_config
+
+# Run offline unit tests
+python3 -m unittest -v
 ```
 
-Inspect a specific file:
+Exit codes: `0` = all checked values explicitly meet this baseline; `1` = one or more items need review; `2` = input file could not be read.
 
-```bash
-python3 ssh_config_auditor.py --config ./sshd_config
-```
+## Scope and limitations
 
-Generate JSON:
+This is a deliberately small file-level check, **not** a complete OpenSSH configuration interpreter:
 
-```bash
-python3 ssh_config_auditor.py --config ./sshd_config --json
-```
+- It stops at the first `Match` block and does not evaluate per-user/per-host rules.
+- It does not expand `Include` directives.
+- It does not reconstruct all version-specific defaults or effective daemon behavior.
+- It checks the last occurrence of a directive in the global section.
 
-Example output (illustrative):
-
-```text
-SSH configuration baseline: ./sshd_config
-Global directives parsed: 8
-[HIGH] PermitRootLogin: Direct root SSH login is enabled or not explicitly restricted.
-  Recommendation: Set PermitRootLogin no, or use prohibit-password only when key-based root access is justified.
-[MEDIUM] PasswordAuthentication: Password-based SSH authentication is enabled or not explicitly disabled.
-  Recommendation: Prefer key-based authentication and set PasswordAuthentication no where operationally supported.
-```
-
-## Important limitations
-
-This is a lightweight static baseline check, not a complete OpenSSH configuration interpreter:
-
-- It reads only the file supplied with `--config`; `Include` files are reported but not expanded.
-- `Match` blocks are reported but not evaluated.
-- It does not reconstruct every OpenSSH default or distribution-specific behavior.
-- A finding is a review signal, not proof that the running daemon has that effective setting.
-
-For authoritative validation on the target host, review the effective configuration and syntax:
+For the effective configuration on the server, use the installed OpenSSH tools:
 
 ```bash
 sudo sshd -t
 sudo sshd -T
+sudo sshd -T -C user=testuser,host=server.example,addr=192.0.2.10
 ```
 
-Review any proposed hardening change against access requirements and keep an existing administrative session available before restarting SSH.
+Replace the example connection attributes with values relevant to your environment. Consult `sshd_config(5)` for the installed OpenSSH version.
 
-## Exit codes
+## Safe remediation workflow
 
-- `0`: no HIGH or CRITICAL findings
-- `1`: at least one HIGH or CRITICAL finding
-- `2`: input file could not be read
+1. Keep an existing administrative SSH session open.
+2. Back up the configuration before editing.
+3. Confirm key-based access and recovery access before disabling password authentication.
+4. Validate syntax with `sshd -t`.
+5. Inspect effective settings with `sshd -T`, including relevant `-C` contexts.
+6. Reload only after validation, then test a new session before closing the original one.
 
 ## Responsible use
 
-Use this utility only on systems you administer or are explicitly authorized to assess. It is designed for local defensive auditing.
+Use only on systems you administer or are explicitly authorized to assess. A clean result from this script does not prove that the running SSH service is secure.
+
+MIT (repository-level license).
