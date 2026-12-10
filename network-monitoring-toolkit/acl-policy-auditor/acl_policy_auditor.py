@@ -75,7 +75,7 @@ def audit_lines(lines: Iterable[str], source: str = "<memory>") -> AuditResult:
         protocol = tokens[1].lower() if len(tokens) > 1 else "unknown"
         # This auditor intentionally supports a conservative subset of IOS ACL syntax.
         # It inspects the common protocol/source/wildcard/destination positions.
-        if len(tokens) < 5:
+        if len(tokens) < 4:
             findings.append(Finding(
                 line_no, "info", raw.strip(),
                 "Rule was not fully parsed by the supported IOS ACL subset.",
