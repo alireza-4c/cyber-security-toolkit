@@ -1,0 +1,6 @@
+! Sample only — not intended for production deployment
+ip access-list extended EDGE-IN
+ 10 permit ip any any
+ 20 permit tcp 10.10.10.0 0.0.0.255 any eq 23
+ 30 permit tcp 10.10.20.0 0.0.0.255 192.0.2.10 0.0.0.0 eq 443
+ 40 deny ip any any
