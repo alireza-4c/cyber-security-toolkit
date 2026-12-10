@@ -12,6 +12,7 @@ A collection of focused utilities for network administrators, students, and auth
 | [Subnet Calculator](subnet-calculator/) | IPv4/IPv6 CIDR calculations | Offline; sends no packets |
 | [TLS Certificate Inspector](tls-certificate-inspector/) | Certificate identity, SAN, expiry, TLS version, and cipher summary | One TLS connection to one selected host and port; certificate verification remains enabled |
 | [DNS Security & Configuration Analyzer](dns-security-analyzer/) | DNS record summary and basic SPF/DMARC presence checks | Bounded DNS queries for one explicitly supplied domain |
+| [Cisco ACL Policy Auditor](acl-policy-auditor/) | Heuristic review of a local Cisco IOS-style IPv4 ACL export | Offline; reads a local text file and sends no packets |
 
 ## Recommended workflow
 
