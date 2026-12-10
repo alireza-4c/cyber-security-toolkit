@@ -46,10 +46,17 @@ The emphasis is on **clear scope, safe defaults, reproducible behavior, and usef
 | [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/) | Calculates IPv4/IPv6 CIDR details offline, with human-readable and JSON output | Python · standard library |
 | [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/) | Inspects one TLS endpoint with normal certificate and hostname verification | Python · standard library |
 | [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/) | Queries selected DNS records and checks basic SPF/DMARC presence | Python · standard library |
+| [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Audits a local IOS-style IPv4 ACL export for broad permits and risky management services | Python · standard library |
 
 Start here: [Network Monitoring Toolkit](network-monitoring-toolkit/)
 
-### Linux security\n\n| Project | What it does |\n|---|---|\n| [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Performs read-only baseline checks on one sshd_config file; does not expand Include or Match rules | Python · standard library |\n\n### Web application security
+### Linux security
+
+| Project | What it does |
+|---|---|
+| [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Performs read-only baseline checks on one sshd_config file; does not expand Include or Match rules |
+
+### Web application security
 
 | Project | What it does |
 |---|---|
@@ -84,19 +91,17 @@ Browse all reports: [CVE Reports](cve-reports/)
 cyber-security-toolkit/
 ├── ciscopanel-clean/
 ├── cve-reports/
-│   ├── CVE-2026-140409/
-│   └── CVE-2026-142505/
 ├── cybersecurity-labs/
 ├── cybersecurity-notes/
 ├── linux-security-toolkit/
 ├── network-monitoring-toolkit/
+│   ├── acl-policy-auditor/
 │   ├── dns-security-analyzer/
 │   ├── port-scanner/
 │   ├── subnet-calculator/
 │   └── tls-certificate-inspector/
 ├── python-and-termux-tools/
 └── web-security-toolkit/
-    └── http-header-audit/
 ```
 
 ## Getting started
