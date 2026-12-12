@@ -1,155 +1,138 @@
 <!--
   Cyber Security Toolkit
-  Maintainer: alireza-4c
+  Maintainer: Alireza Sanaei (@alireza-4c)
 -->
 
 <div align="center">
 
 # Cyber Security Toolkit
 
-### Practical security engineering · Network tooling · Web security · Technical research
+### Practical Cybersecurity · Network Security · Web Application Security · Security Engineering
 
 <p>
-  <a href="https://github.com/alireza-4c"><img src="https://img.shields.io/badge/GitHub-alireza--4c-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge" alt="MIT License">
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Focus-Defensive%20Security-0A7EA4?style=for-the-badge" alt="Defensive Security">
+  <a href="https://github.com/alireza-4c"><img src="https://img.shields.io/badge/GitHub-alireza--4c-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Focus-Security%20Engineering-0A7EA4?style=for-the-badge" alt="Security engineering">
 </p>
 
-**An organized collection of practical tools, security labs, and evidence-based vulnerability research.**
+**An open-source portfolio of practical security tools, defensive audits, hands-on labs, and vulnerability research.**
 
-[Explore tools](#-project-catalog) · [Read CVE reports](#-vulnerability-research) · [Safety](#-responsible-use)
+[Explore featured projects](#-featured-projects) · [Browse the catalog](#-project-catalog) · [Responsible use](#-responsible-use)
 
 </div>
 
 ---
 
-## Overview
+## About this repository
 
-This repository is maintained by [Alireza Sanaei](https://github.com/alireza-4c) and brings together small, documented utilities and technical research across:
+**Cyber Security Toolkit** is maintained by [Alireza Sanaei](https://github.com/alireza-4c). It collects documented, reproducible projects across network security, Linux hardening, web application security, cloud security, Python automation, and vulnerability research.
 
-- Network diagnostics, monitoring, and troubleshooting
-- Linux and system security
-- Web application security and defensive testing
-- Vulnerability analysis and remediation guidance
-- Practical labs, automation, and technical notes
+The goal is practical security engineering: small tools that solve a clearly defined problem, explain their scope, and can be reviewed and tested. Projects favor safe defaults, transparent behavior, offline tests where practical, and documentation that distinguishes findings from assumptions.
 
-The emphasis is on **clear scope, safe defaults, reproducible behavior, and useful documentation**. Each published tool should explain what it does, how to run it, what it does not do, and how to test it safely.
+## Featured projects
+
+| Project | Area | Practical value |
+|---|---|---|
+| [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Network security | Checks TCP connectivity for a bounded port selection on one explicitly supplied host. |
+| [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/) | Network engineering | Calculates IPv4 and IPv6 subnet details offline. |
+| [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/) | Network / TLS | Inspects a TLS endpoint while retaining certificate and hostname verification. |
+| [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/) | DNS security | Reviews selected DNS records and basic SPF/DMARC presence. |
+| [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
+| [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
+| [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
+| [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
 
 ## Project catalog
 
-### Network monitoring & diagnostics
+### Network security and monitoring
 
-| Project | What it does | Implementation |
-|---|---|---|
-| [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Checks TCP connectivity for a bounded port selection on one explicitly supplied host | Python · standard library |
-| [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/) | Calculates IPv4/IPv6 CIDR details offline, with human-readable and JSON output | Python · standard library |
-| [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/) | Inspects one TLS endpoint with normal certificate and hostname verification | Python · standard library |
-| [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/) | Queries selected DNS records and checks basic SPF/DMARC presence | Python · standard library |
-| [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Audits a local IOS-style IPv4 ACL export for broad permits and risky management services | Python · standard library |
+Tools for network diagnostics, protocol configuration review, subnet planning, and defensive policy analysis.
 
-Start here: [Network Monitoring Toolkit](network-monitoring-toolkit/)
+- [Network Monitoring Toolkit](network-monitoring-toolkit/)
+- [TCP Port Scanner](network-monitoring-toolkit/port-scanner/)
+- [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/)
+- [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/)
+- [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/)
+- [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/)
 
 ### Cloud security
 
-| Project | What it does |
-|---|---|
-| [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Audits a local IAM policy JSON file for broad Allow actions/resources and wildcard principals; fully offline and read-only |
+- [Cloud Security Toolkit](cloud-security-toolkit/)
+- [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/)
 
-Start here: [Cloud Security Toolkit](cloud-security-toolkit/)
+### Linux security and hardening
 
-### Linux security
-
-| Project | What it does |
-|---|---|
-| [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Performs read-only baseline checks on one sshd_config file; does not expand Include or Match rules |
+- [Linux Security Toolkit](linux-security-toolkit/)
+- [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/)
 
 ### Web application security
 
-| Project | What it does |
-|---|---|
-| [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Performs a passive, single-URL check of common HTTP security headers and cookie attributes |
+- [Web Security Toolkit](web-security-toolkit/)
+- [HTTP Security Header Audit](web-security-toolkit/http-header-audit/)
 
-Start here: [Web Security Toolkit](web-security-toolkit/)
+### Vulnerability research and CVE analysis
 
-### Vulnerability research
+Technical CVE reports preserve original identifiers and technical terminology. Reports aim to explain affected components, attack prerequisites, impact, evidence, and remediation while separating verified facts from uncertainty.
 
-Technical CVE reports are written in Persian, retain original vulnerability identifiers and technical terminology, and distinguish confirmed evidence from assumptions.
+- [CVE Reports](cve-reports/)
 
-| Advisory | Focus |
-|---|---|
-| [CVE-2026-140409 — ZITADEL Login V2](cve-reports/CVE-2026-140409/) | Authentication and internal-function exposure; affected versions, impact, and remediation |
-| [CVE-2026-142505 — CyberPanel](cve-reports/CVE-2026-142505/) | Authorization boundaries in WordPress remote-backup scheduling and tenant isolation |
+### Labs, notes, and automation
 
-Browse all reports: [CVE Reports](cve-reports/)
+- [Cybersecurity Labs](cybersecurity-labs/) — isolated practice environments and walkthroughs.
+- [Cybersecurity Notes](cybersecurity-notes/) — structured technical notes and command references.
+- [Python & Termux Tools](python-and-termux-tools/) — small Python automation and mobile-terminal utilities.
+- [CiscoPanel Clean](ciscopanel-clean/) — reserved for a separately reviewed and sanitized release; not presented as production-ready software.
 
-### Additional areas
+## Technology and focus areas
 
-| Directory | Scope |
-|---|---|
-| [Linux Security Toolkit](linux-security-toolkit/) | Linux administration, hardening, and auditing utilities |
-| [Cybersecurity Labs](cybersecurity-labs/) | Isolated practice environments and walkthroughs |
-| [Cybersecurity Notes](cybersecurity-notes/) | Structured technical notes and command references |
-| [Python & Termux Tools](python-and-termux-tools/) | Small Python automation and mobile-terminal utilities |
-| [CiscoPanel Clean](ciscopanel-clean/) | Reserved for a separately reviewed and sanitized release; not represented as a production-ready public release |
+- **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, monitoring.
+- **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
+- **System security:** Linux administration, SSH configuration review, hardening.
+- **Cloud security:** AWS IAM policy review and least-privilege analysis.
+- **Automation:** Python, command-line utilities, JSON, unit testing.
+- **Research:** CVE analysis, technical documentation, remediation guidance.
 
-## Repository layout
+## Quick start
 
-```text
-cyber-security-toolkit/
-├── cloud-security-toolkit/\n│   └── iam-policy-auditor/\n├── ciscopanel-clean/
-├── cve-reports/
-├── cybersecurity-labs/
-├── cybersecurity-notes/
-├── linux-security-toolkit/
-├── network-monitoring-toolkit/
-│   ├── acl-policy-auditor/
-│   ├── dns-security-analyzer/
-│   ├── port-scanner/
-│   ├── subnet-calculator/
-│   └── tls-certificate-inspector/
-├── python-and-termux-tools/
-└── web-security-toolkit/
-```
+1. Choose a project from the catalog above.
+2. Read its project-specific README before execution.
+3. Review the prerequisites, target scope, network behavior, and limitations.
+4. Use the documented command with an authorized target or sample data.
+5. Run the included offline tests when available.
 
-## Getting started
+Most utilities use the Python standard library. Python version requirements and exact commands are documented in each project directory.
 
-1. Open a project directory from the catalog.
-2. Read its README before running anything.
-3. Check prerequisites, scope, network behavior, and limitations.
-4. Use a supported Python version and follow the documented commands.
-5. Run the included tests where available.
+## Quality and safety principles
 
-Most published utilities use only the Python standard library. Individual project documentation is authoritative for version requirements and test coverage.
-
-## Quality principles
-
-- **Explicit scope:** tools state whether they operate offline, against one host, one URL, or a bounded set of records.
-- **Safe defaults:** avoid destructive actions, broad target discovery, and unnecessary privileges.
-- **Verifiable claims:** research reports link to primary advisories and clearly label unknown implementation details.
-- **Useful tests:** include offline unit tests where practical; never imply tests passed unless they were actually executed.
-- **Maintainable documentation:** installation, usage, parameters, sample output, limitations, and safety notes belong with each tool.
+- **Explicit scope:** every tool should state whether it is offline, local-file based, or contacts a specific host or URL.
+- **Safe defaults:** no destructive actions, stealth behavior, credential collection, or uncontrolled target discovery.
+- **Least privilege:** tools should request only the access needed for their stated function.
+- **Reproducibility:** provide sample data and offline tests where practical.
+- **Honest reporting:** document limitations and avoid presenting heuristic results as proof of exploitability.
+- **Privacy:** never commit credentials, private keys, customer data, private infrastructure details, or sensitive operational records.
 
 ## Responsible use
 
-These projects are intended for education, defensive engineering, and authorized security assessments.
+This repository is intended for education, defensive engineering, and authorized security assessments.
 
 - Use tools only on systems and networks you own or have explicit permission to assess.
-- Do not use this repository to access, disrupt, exploit, or exfiltrate data from third-party systems.
-- Review each tool's documented scope and rate limits before use.
-- Practice in isolated labs with synthetic data whenever possible.
+- Do not use this repository to disrupt, exploit, access, or extract data from third-party systems.
+- Respect applicable laws, rules of engagement, and service policies.
+- Prefer isolated labs and synthetic data for practice.
+- Review each project's safety notes and limitations before use.
 
 ## Contributing
 
-Contributions that improve correctness, documentation, tests, and defensive value are welcome.
+Improvements to correctness, tests, documentation, accessibility, and defensive value are welcome.
 
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 - Report suspected vulnerabilities privately according to [SECURITY.md](SECURITY.md).
-- Do not submit secrets, private infrastructure details, customer data, or code you do not have permission to publish.
+- Submit only code and material you have the right to publish.
 
 ## License
 
-Unless a subdirectory states otherwise, this repository is released under the [MIT License](LICENSE).
+Unless a project directory states otherwise, this repository is distributed under the [MIT License](LICENSE).
 
 ---
 
@@ -157,6 +140,8 @@ Unless a subdirectory states otherwise, this repository is released under the [M
 
 Maintained by **[Alireza Sanaei](https://github.com/alireza-4c)**
 
-<sub>Security research · Network security · Web security · Software engineering</sub>
+[GitHub](https://github.com/alireza-4c) · [Cyber Security Toolkit](https://github.com/alireza-4c/cyber-security-toolkit) · [LinkedIn](https://www.linkedin.com/in/alireza-sanaei-890202243/)
+
+<sub>Network Security · Penetration Testing · Web Security · Security Research</sub>
 
 </div>
