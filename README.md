@@ -50,6 +50,14 @@ The emphasis is on **clear scope, safe defaults, reproducible behavior, and usef
 
 Start here: [Network Monitoring Toolkit](network-monitoring-toolkit/)
 
+### Cloud security
+
+| Project | What it does |
+|---|---|
+| [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Audits a local IAM policy JSON file for broad Allow actions/resources and wildcard principals; fully offline and read-only |
+
+Start here: [Cloud Security Toolkit](cloud-security-toolkit/)
+
 ### Linux security
 
 | Project | What it does |
@@ -89,7 +97,7 @@ Browse all reports: [CVE Reports](cve-reports/)
 
 ```text
 cyber-security-toolkit/
-├── ciscopanel-clean/
+├── cloud-security-toolkit/\n│   └── iam-policy-auditor/\n├── ciscopanel-clean/
 ├── cve-reports/
 ├── cybersecurity-labs/
 ├── cybersecurity-notes/
