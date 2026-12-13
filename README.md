@@ -41,7 +41,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
-| [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
+| [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |\n| [Offline Web Access Log Analyzer](log-analysis-toolkit/access-log-analyzer/) | Log analysis | Reviews local Apache/Nginx combined logs for selected reconnaissance and error patterns. |
 
 ## Project catalog
 
@@ -89,7 +89,7 @@ Technical CVE reports preserve original identifiers and technical terminology. R
 - **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, monitoring.
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
 - **System security:** Linux administration, SSH configuration review, hardening.
-- **Cloud security:** AWS IAM policy review and least-privilege analysis.
+- **Cloud security:** AWS IAM policy review and least-privilege analysis.\n- **Log analysis:** offline web access-log parsing, HTTP status summaries, and heuristic triage.
 - **Automation:** Python, command-line utilities, JSON, unit testing.
 - **Research:** CVE analysis, technical documentation, remediation guidance.
 
