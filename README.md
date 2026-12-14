@@ -65,6 +65,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 
 - [Linux Security Toolkit](linux-security-toolkit/)
 - [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/)
+- [Systemd Service Unit Auditor](linux-security-toolkit/systemd-unit-auditor/) — offline review of service privilege and sandboxing settings.
 
 ### Web application security
 
