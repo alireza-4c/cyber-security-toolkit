@@ -39,6 +39,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/) | Network / TLS | Inspects a TLS endpoint while retaining certificate and hostname verification. |
 | [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/) | DNS security | Reviews selected DNS records and basic SPF/DMARC presence. |
 | [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
+| [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) | Network defense | Audits a normalized Windows Defender Firewall export for broad inbound access and exposed RDP/SMB; offline and read-only. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |\n| [Offline Web Access Log Analyzer](log-analysis-toolkit/access-log-analyzer/) | Log analysis | Reviews local Apache/Nginx combined logs for selected reconnaissance and error patterns. |
@@ -55,6 +56,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/)
 - [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/)
 - [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/)
+- [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) — offline review of broad inbound rules, RDP/SMB exposure, and rule scope.
 
 ### Cloud security
 
@@ -87,7 +89,7 @@ Technical CVE reports preserve original identifiers and technical terminology. R
 
 ## Technology and focus areas
 
-- **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, monitoring.
+- **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, Windows Firewall policy review, monitoring.
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
 - **System security:** Linux administration, SSH configuration review, hardening.
 - **Cloud security:** AWS IAM policy review and least-privilege analysis.\n- **Log analysis:** offline web access-log parsing, HTTP status summaries, and heuristic triage.
