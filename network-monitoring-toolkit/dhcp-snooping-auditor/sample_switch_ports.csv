@@ -1,0 +1,5 @@
+interface,role,dhcp_snooping,trusted,portfast,bpdu_guard
+GigabitEthernet1/0/1,access,no,yes,no,no
+GigabitEthernet1/0/2,access,yes,no,yes,yes
+GigabitEthernet1/0/48,uplink,yes,yes,no,no
+GigabitEthernet1/0/47,trunk,yes,no,no,no
