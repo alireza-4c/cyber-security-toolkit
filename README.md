@@ -41,6 +41,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
 | [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) | Network defense | Audits a normalized Windows Defender Firewall export for broad inbound access and exposed RDP/SMB; offline and read-only. |
 | [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) | Network defense | Reviews normalized switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps; offline and read-only. |
+| [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) | Network monitoring | Reviews normalized Zeek connection CSV for unusual destination/port fan-out and regular outbound intervals; offline and read-only. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
@@ -60,6 +61,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/)
 - [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) — offline review of broad inbound rules, RDP/SMB exposure, and rule scope.
 - [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) — offline review of DHCP snooping trust boundaries, uplinks, and access-port STP protections.
+- [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) — offline heuristics for connection fan-out, port diversity, and regular outbound session intervals.
 
 ### Cloud security
 
