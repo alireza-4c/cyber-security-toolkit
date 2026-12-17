@@ -10,27 +10,19 @@ A collection of focused utilities for network administrators, students, and auth
 |---|---|---|
 | [TCP Port Scanner](port-scanner/) | TCP reachability checks for selected ports | One explicitly supplied host; bounded port count and concurrency |
 | [Subnet Calculator](subnet-calculator/) | IPv4/IPv6 CIDR calculations | Offline; sends no packets |
-| [TLS Certificate Inspector](tls-certificate-inspector/) | Certificate identity, SAN, expiry, TLS version, and cipher summary | One TLS connection to one selected host and port; certificate verification remains enabled |
-| [DNS Security & Configuration Analyzer](dns-security-analyzer/) | DNS record summary and basic SPF/DMARC presence checks | Bounded DNS queries for one explicitly supplied domain |
-| [Cisco ACL Policy Auditor](acl-policy-auditor/) | Heuristic review of a local Cisco IOS-style IPv4 ACL export | Offline; reads a local text file and sends no packets |
-| [Windows Firewall Policy Auditor](windows-firewall-policy-auditor/) | Reviews a normalized Windows Defender Firewall export for broad inbound access and RDP/SMB exposure | Offline; reads a local CSV and sends no packets |
+| [TLS Certificate Inspector](tls-certificate-inspector/) | Certificate identity, SAN, expiry, TLS version, and cipher summary | One TLS connection; certificate verification remains enabled |
+| [DNS Security & Configuration Analyzer](dns-security-analyzer/) | DNS record summary and SPF/DMARC checks | Bounded DNS queries for one domain |
+| [Cisco ACL Policy Auditor](acl-policy-auditor/) | Heuristic review of local Cisco IOS-style ACL export | Offline |
+| [Windows Firewall Policy Auditor](windows-firewall-policy-auditor/) | Reviews normalized Windows Firewall export for broad inbound access and RDP/SMB exposure | Offline |
+| [DHCP Snooping Auditor](dhcp-snooping-auditor/) | Reviews switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps | Offline |
+| [Zeek Connection Log Triage](zeek-conn-log-triage/) | Flags unusual destination/port fan-out and regular outbound session intervals in normalized Zeek connection CSV | Offline; local file only |
 
 ## Recommended workflow
-
 1. Select the tool matching the task.
 2. Review its requirements, parameters, and limitations.
-3. Confirm that the target is within your authorization.
-4. Start with a lab or test endpoint.
-5. Run the documented unit tests and compare output with the expected behavior.
+3. Confirm authorization for the data or target.
+4. Start with a lab or sample data.
+5. Run the documented unit tests and compare output with expected behavior.
 
-## Design principles
-
-- Small, single-purpose command-line utilities
-- Python standard library wherever practical
-- Bounded targets, timeouts, and concurrency
-- Human-readable output; JSON where useful for automation
-- Offline tests for parsers and core logic where practical
-
-## Safety
-
-Use these utilities only on systems and networks you own or are explicitly authorized to assess. They are not substitutes for a full network monitoring platform or a comprehensive vulnerability assessment.
+## Design and safety
+Small, single-purpose utilities; Python standard library where practical; bounded targets and transparent behavior; offline tests for parsers and core logic where practical. Use only systems and logs you are authorized to assess. These tools are not substitutes for a full monitoring platform or incident-response process.
