@@ -1,0 +1,7 @@
+Dec 18 08:00:01 lab sshd[1201]: Failed password for root from 203.0.113.8 port 5012 ssh2
+Dec 18 08:00:03 lab sshd[1201]: Failed password for invalid user admin from 203.0.113.8 port 5013 ssh2
+Dec 18 08:00:05 lab sshd[1201]: Failed password for root from 203.0.113.8 port 5014 ssh2
+Dec 18 08:00:07 lab sshd[1201]: Failed password for root from 203.0.113.8 port 5015 ssh2
+Dec 18 08:00:09 lab sshd[1201]: Failed password for root from 203.0.113.8 port 5016 ssh2
+Dec 18 08:01:10 lab sshd[1201]: Accepted publickey for ops from 203.0.113.8 port 5017 ssh2
+Dec 18 08:02:00 lab sshd[1300]: Invalid user oracle from 198.51.100.4
