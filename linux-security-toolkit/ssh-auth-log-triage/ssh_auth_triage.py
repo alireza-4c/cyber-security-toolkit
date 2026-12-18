@@ -4,9 +4,9 @@ import argparse, json, re
 from collections import Counter
 from pathlib import Path
 
-FAILED = re.compile(r"Failed password for (?:invalid user )?(?P<user>\\S+) from (?P<ip>[0-9a-fA-F:.]+) port (?P<port>\\d+)")
-INVALID = re.compile(r"Invalid user (?P<user>\\S+) from (?P<ip>[0-9a-fA-F:.]+)")
-ACCEPTED = re.compile(r"Accepted (?:password|publickey) for (?P<user>\\S+) from (?P<ip>[0-9a-fA-F:.]+) port (?P<port>\\d+)")
+FAILED = re.compile(r"Failed password for (?:invalid user )?(?P<user>\S+) from (?P<ip>[0-9a-fA-F:.]+) port (?P<port>\d+)")
+INVALID = re.compile(r"Invalid user (?P<user>\S+) from (?P<ip>[0-9a-fA-F:.]+)")
+ACCEPTED = re.compile(r"Accepted (?:password|publickey) for (?P<user>\S+) from (?P<ip>[0-9a-fA-F:.]+) port (?P<port>\d+)")
 
 def analyze(text, threshold=5):
     failures, successes, invalids = Counter(), Counter(), Counter()
