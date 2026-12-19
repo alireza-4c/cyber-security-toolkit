@@ -37,6 +37,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [TCP Port Scanner](network-monitoring-toolkit/port-scanner/) | Network security | Checks TCP connectivity for a bounded port selection on one explicitly supplied host. |
 | [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/) | Network engineering | Calculates IPv4 and IPv6 subnet details offline. |
 | [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/) | Network / TLS | Inspects a TLS endpoint while retaining certificate and hostname verification. |
+| [Offline TLS Posture Auditor](network-monitoring-toolkit/tls-posture-auditor/) | Network / TLS | Audits exported TLS inventory reports offline for protocol, certificate-lifetime, cipher, signature, and verification signals. |
 | [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/) | DNS security | Reviews selected DNS records and basic SPF/DMARC presence. |
 | [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
 | [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) | Network defense | Audits a normalized Windows Defender Firewall export for broad inbound access and exposed RDP/SMB; offline and read-only. |
@@ -58,6 +59,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [TCP Port Scanner](network-monitoring-toolkit/port-scanner/)
 - [Subnet Calculator](network-monitoring-toolkit/subnet-calculator/)
 - [TLS Certificate Inspector](network-monitoring-toolkit/tls-certificate-inspector/)
+- [Offline TLS Posture Auditor](network-monitoring-toolkit/tls-posture-auditor/) — offline review of normalized TLS inventory JSON for legacy protocol versions, certificate expiry, weak cipher/signature markers, and recorded verification failures.
 - [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/)
 - [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/)
 - [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) — offline review of broad inbound rules, RDP/SMB exposure, and rule scope.
@@ -65,34 +67,27 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) — offline heuristics for connection fan-out, port diversity, and regular outbound session intervals.
 
 ### Cloud security
-
 - [Cloud Security Toolkit](cloud-security-toolkit/)
 - [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/)
 
 ### Linux security and hardening
-
 - [Linux Security Toolkit](linux-security-toolkit/)
 - [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/)
-- [Systemd Service Unit Auditor](linux-security-toolkit/systemd-unit-auditor/) — offline review of service privilege and sandboxing settings.
-- [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/) — offline triage of OpenSSH authentication events and repeated source patterns.
+- [Systemd Service Unit Auditor](linux-security-toolkit/systemd-unit-auditor/)
+- [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/)
 
 ### Web application security
-
 - [Web Security Toolkit](web-security-toolkit/)
 - [HTTP Security Header Audit](web-security-toolkit/http-header-audit/)
 
 ### Vulnerability research and CVE analysis
-
-Technical CVE reports preserve original identifiers and technical terminology. Reports aim to explain affected components, attack prerequisites, impact, evidence, and remediation while separating verified facts from uncertainty.
-
 - [CVE Reports](cve-reports/)
 
 ### Labs, notes, and automation
-
-- [Cybersecurity Labs](cybersecurity-labs/) — isolated practice environments and walkthroughs.
-- [Cybersecurity Notes](cybersecurity-notes/) — structured technical notes and command references.
-- [Python & Termux Tools](python-and-termux-tools/) — small Python automation and mobile-terminal utilities.
-- [CiscoPanel Clean](ciscopanel-clean/) — reserved for a separately reviewed and sanitized release; not presented as production-ready software.
+- [Cybersecurity Labs](cybersecurity-labs/)
+- [Cybersecurity Notes](cybersecurity-notes/)
+- [Python & Termux Tools](python-and-termux-tools/)
+- [CiscoPanel Clean](ciscopanel-clean/)
 
 ## Technology and focus areas
 
@@ -105,20 +100,18 @@ Technical CVE reports preserve original identifiers and technical terminology. R
 - **Research:** CVE analysis, technical documentation, remediation guidance.
 
 ## Quick start
-
-1. Choose a project from the catalog above.
+1. Choose a project from the catalog.
 2. Read its project-specific README before execution.
-3. Review the prerequisites, target scope, network behavior, and limitations.
+3. Review prerequisites, target scope, network behavior, and limitations.
 4. Use the documented command with an authorized target or sample data.
-5. Run the included offline tests when available.
+5. Run included offline tests when available.
 
 Most utilities use the Python standard library. Python version requirements and exact commands are documented in each project directory.
 
 ## Quality and safety principles
-
-- **Explicit scope:** every tool should state whether it is offline, local-file based, or contacts a specific host or URL.
+- **Explicit scope:** every tool states whether it is offline, local-file based, or contacts a specific host or URL.
 - **Safe defaults:** no destructive actions, stealth behavior, credential collection, or uncontrolled target discovery.
-- **Least privilege:** tools should request only the access needed for their stated function.
+- **Least privilege:** tools request only the access needed for their stated function.
 - **Reproducibility:** provide sample data and offline tests where practical.
 - **Honest reporting:** document limitations and avoid presenting heuristic results as proof of exploitability.
 - **Privacy:** never commit credentials, private keys, customer data, private infrastructure details, or sensitive operational records.
@@ -134,9 +127,6 @@ This repository is intended for education, defensive engineering, and authorized
 - Review each project's safety notes and limitations before use.
 
 ## Contributing
-
-Improvements to correctness, tests, documentation, accessibility, and defensive value are welcome.
-
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 - Report suspected vulnerabilities privately according to [SECURITY.md](SECURITY.md).
 - Submit only code and material you have the right to publish.

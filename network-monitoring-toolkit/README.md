@@ -11,6 +11,7 @@ A collection of focused utilities for network administrators, students, and auth
 | [TCP Port Scanner](port-scanner/) | TCP reachability checks for selected ports | One explicitly supplied host; bounded port count and concurrency |
 | [Subnet Calculator](subnet-calculator/) | IPv4/IPv6 CIDR calculations | Offline; sends no packets |
 | [TLS Certificate Inspector](tls-certificate-inspector/) | Certificate identity, SAN, expiry, TLS version, and cipher summary | One TLS connection; certificate verification remains enabled |
+| [Offline TLS Posture Auditor](tls-posture-auditor/) | Reviews normalized TLS inventory JSON for legacy protocols, expiry, weak cipher/signature markers, and recorded verification failures | Offline; local JSON only |
 | [DNS Security & Configuration Analyzer](dns-security-analyzer/) | DNS record summary and SPF/DMARC checks | Bounded DNS queries for one domain |
 | [Cisco ACL Policy Auditor](acl-policy-auditor/) | Heuristic review of local Cisco IOS-style ACL export | Offline |
 | [Windows Firewall Policy Auditor](windows-firewall-policy-auditor/) | Reviews normalized Windows Firewall export for broad inbound access and RDP/SMB exposure | Offline |

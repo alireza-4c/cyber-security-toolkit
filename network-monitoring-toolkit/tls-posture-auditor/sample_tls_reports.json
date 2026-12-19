@@ -1,0 +1,35 @@
+[
+  {
+    "host": "legacy.example.test",
+    "port": 443,
+    "tls_version": "TLSv1.1",
+    "cipher": "ECDHE-RSA-AES128-SHA",
+    "not_after": "2027-01-03T00:00:00Z",
+    "signature_algorithm": "sha1WithRSAEncryption",
+    "subject_alt_names": ["DNS:legacy.example.test"],
+    "hostname_verified": true,
+    "chain_verified": true
+  },
+  {
+    "host": "service.example.test",
+    "port": 443,
+    "tls_version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "not_after": "2027-11-30T00:00:00Z",
+    "signature_algorithm": "sha256WithRSAEncryption",
+    "subject_alt_names": ["DNS:service.example.test"],
+    "hostname_verified": true,
+    "chain_verified": true
+  },
+  {
+    "host": "expired.example.test",
+    "port": 443,
+    "tls_version": "TLSv1.2",
+    "cipher": "TLS_RSA_WITH_3DES_EDE_CBC_SHA",
+    "not_after": "2026-11-01T00:00:00Z",
+    "signature_algorithm": "sha256WithRSAEncryption",
+    "subject_alt_names": [],
+    "hostname_verified": false,
+    "chain_verified": false
+  }
+]
