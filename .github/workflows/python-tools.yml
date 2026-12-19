@@ -20,5 +20,8 @@ jobs:
       - name: Run HTTP header audit tests
         working-directory: web-security-toolkit/http-header-audit
         run: python -m unittest -v
+      - name: Run offline TLS posture auditor tests
+        working-directory: network-monitoring-toolkit/tls-posture-auditor
+        run: python -m unittest -v
       - name: Compile Python tools
-        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit
+        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit network-monitoring-toolkit/tls-posture-auditor
