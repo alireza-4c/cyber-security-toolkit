@@ -39,5 +39,10 @@ class KubernetesManifestAuditorTests(unittest.TestCase):
     def test_unknown_kind_ignored(self):
         self.assertEqual(audit({"kind": "Service", "metadata": {"name": "s"}})["workloads_audited"], 0)
 
+    def test_top_level_array_and_kubernetes_list(self):
+        pod = {"kind": "Pod", "metadata": {"name": "p"}, "spec": {"containers": []}}
+        self.assertEqual(audit([pod])["workloads_audited"], 1)
+        self.assertEqual(audit({"kind": "List", "items": [pod]})["workloads_audited"], 1)
+
 if __name__ == "__main__":
     unittest.main()
