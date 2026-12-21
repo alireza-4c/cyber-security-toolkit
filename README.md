@@ -44,7 +44,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) | Network defense | Reviews normalized switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps; offline and read-only. |
 | [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) | Network monitoring | Reviews normalized Zeek connection CSV for unusual destination/port fan-out and regular outbound intervals; offline and read-only. |
 | [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/) | Linux / SSH security | Reviews local OpenSSH authentication logs for repeated failures, invalid-user probing, and failure-plus-success source correlations; offline and read-only. |
-| [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
+| [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |\n| [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/) | Cloud security | Reviews exported security-group ingress for internet-wide sources, unrestricted protocols, and sensitive public ports; offline. |\n| [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/) | Cloud-native security | Reviews Kubernetes JSON workload manifests for privileged containers, host namespace access, HostPath, and container hardening gaps; offline. |
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
 | [Offline Web Access Log Analyzer](log-analysis-toolkit/access-log-analyzer/) | Log analysis | Reviews local Apache/Nginx combined logs for selected reconnaissance and error patterns. |
@@ -94,7 +94,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, Windows Firewall policy review, DHCP snooping, switch-port hardening, monitoring.
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
 - **System security:** Linux administration, SSH configuration review, authentication-log triage, hardening.
-- **Cloud security:** AWS IAM policy review and least-privilege analysis.
+- **Cloud security:** AWS IAM policy review, security-group ingress exposure, and Kubernetes workload hardening.
 - **Log analysis:** offline web access-log parsing, HTTP status summaries, and heuristic triage.
 - **Automation:** Python, command-line utilities, JSON, unit testing.
 - **Research:** CVE analysis, technical documentation, remediation guidance.
