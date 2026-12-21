@@ -20,7 +20,7 @@ def _pod_spec(obj):
     return None
 
 def audit(document):
-    objects = document.get("items", []) if document.get("kind") == "List" else (document if isinstance(document, list) else [document])
+    objects = document.get("items", []) if isinstance(document, dict) and document.get("kind") == "List" else (document if isinstance(document, list) else [document])
     if not isinstance(objects, list):
         raise ValueError("Expected a Kubernetes JSON object, array, or kind: List")
     findings = []
