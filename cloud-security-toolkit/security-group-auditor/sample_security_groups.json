@@ -1,0 +1,32 @@
+{
+  "SecurityGroups": [
+    {
+      "GroupId": "sg-training-public",
+      "GroupName": "training-public-ingress",
+      "IpPermissions": [
+        {
+          "IpProtocol": "tcp",
+          "FromPort": 22,
+          "ToPort": 22,
+          "IpRanges": [{"CidrIp": "0.0.0.0/0"}]
+        },
+        {
+          "IpProtocol": "-1",
+          "IpRanges": [{"CidrIp": "0.0.0.0/0"}]
+        }
+      ]
+    },
+    {
+      "GroupId": "sg-private-example",
+      "GroupName": "private-example",
+      "IpPermissions": [
+        {
+          "IpProtocol": "tcp",
+          "FromPort": 443,
+          "ToPort": 443,
+          "IpRanges": [{"CidrIp": "10.10.0.0/16"}]
+        }
+      ]
+    }
+  ]
+}
