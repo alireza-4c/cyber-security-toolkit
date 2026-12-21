@@ -21,7 +21,7 @@ jobs:
         working-directory: web-security-toolkit/http-header-audit
         run: python -m unittest -v
       - name: Run offline TLS posture auditor tests
-        working-directory: network-monitoring-toolkit/tls-posture-auditor cloud-security-toolkit/security-group-auditor cloud-security-toolkit/kubernetes-manifest-auditor
+        working-directory: network-monitoring-toolkit/tls-posture-auditor
         run: python -m unittest -v
       - name: Run AWS security group auditor tests
         working-directory: cloud-security-toolkit/security-group-auditor
@@ -30,4 +30,4 @@ jobs:
         working-directory: cloud-security-toolkit/kubernetes-manifest-auditor
         run: python -m unittest -v
       - name: Compile Python tools
-        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit network-monitoring-toolkit/tls-posture-auditor
+        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit network-monitoring-toolkit/tls-posture-auditor cloud-security-toolkit/security-group-auditor cloud-security-toolkit/kubernetes-manifest-auditor
