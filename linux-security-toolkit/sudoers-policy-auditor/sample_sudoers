@@ -1,0 +1,5 @@
+# Example only — never install this sample as a live policy.
+Defaults:helpdesk !authenticate
+alice ALL=(ALL:ALL) NOPASSWD: ALL
+%operators ALL=(root) /usr/bin/systemctl *
+%auditors ALL=(root) /usr/bin/journalctl
