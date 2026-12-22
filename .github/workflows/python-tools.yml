@@ -32,5 +32,8 @@ jobs:
       - name: Run Kubernetes RBAC auditor tests
         working-directory: cloud-security-toolkit/kubernetes-rbac-auditor
         run: python -m unittest -v
+      - name: Run Sudoers policy auditor tests
+        working-directory: linux-security-toolkit/sudoers-policy-auditor
+        run: python -m unittest -v
       - name: Compile Python tools
-        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit network-monitoring-toolkit/tls-posture-auditor cloud-security-toolkit/security-group-auditor cloud-security-toolkit/kubernetes-manifest-auditor cloud-security-toolkit/kubernetes-rbac-auditor
+        run: python -m compileall -q network-monitoring-toolkit/port-scanner web-security-toolkit/http-header-audit network-monitoring-toolkit/tls-posture-auditor cloud-security-toolkit/security-group-auditor cloud-security-toolkit/kubernetes-manifest-auditor cloud-security-toolkit/kubernetes-rbac-auditor linux-security-toolkit/sudoers-policy-auditor
