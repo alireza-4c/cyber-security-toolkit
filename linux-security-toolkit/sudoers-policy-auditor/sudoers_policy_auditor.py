@@ -16,7 +16,7 @@ def audit_text(text: str) -> list[dict[str,str]]:
             findings.append({"severity":"HIGH","line":str(number),"rule":"NOPASSWD","message":"Command specification disables password authentication."})
         if re.match(r"^DEFAULTS(?:\s*:[^\s]+)?\s+.*!AUTHENTICATE\b", upper):
             findings.append({"severity":"HIGH","line":str(number),"rule":"!authenticate","message":"Defaults disables sudo authentication for the matching scope."})
-        if re.search(r"=\s*\(\s*ALL(?:\s*:\s*ALL)?\s*\)\s+ALL(?:\s|$)", upper):
+        if re.search(r"=\s*\(\s*ALL(?:\s*:\s*ALL)?\s*\)\s+.*\bALL\b", upper):
             findings.append({"severity":"HIGH","line":str(number),"rule":"unrestricted-admin","message":"Rule appears to grant unrestricted commands as any runas user."})
         if re.search(r"=\s*\([^)]*\)\s*[^#]*\*", clean):
             findings.append({"severity":"MEDIUM","line":str(number),"rule":"command-wildcard","message":"Wildcard appears in a command specification; review argument matching and scope."})
