@@ -9,6 +9,7 @@ Practical, read-only utilities for Linux administration, baseline auditing, and 
 | [OpenSSH Server Configuration Auditor](ssh-config-auditor/) | Checks a single `sshd_config` file for common hardening gaps | Local, read-only static analysis |
 | [Systemd Service Unit Auditor](systemd-unit-auditor/) | Reviews one local `.service` file for privilege and sandboxing gaps | Offline, read-only static analysis |
 | [SSH Authentication Log Triage](ssh-auth-log-triage/) | Flags repeated OpenSSH authentication failures and suspicious source-IP correlations | Offline, read-only log analysis |
+| [Sudoers Policy Auditor](sudoers-policy-auditor/) | Flags NOPASSWD, disabled authentication, broad admin grants, and command wildcards | Offline, heuristic, read-only |
 
 ## Operational principles
 
@@ -16,3 +17,4 @@ Practical, read-only utilities for Linux administration, baseline auditing, and 
 - Prefer read-only inspection and safe defaults.
 - Do not claim to reconstruct effective daemon configuration when Include files, Match blocks, drop-ins, or platform defaults are not evaluated.
 - Validate SSH syntax with `sshd -t`; validate unit files with `systemd-analyze verify` and inspect effective settings on the target host.
+- Validate sudoers syntax with `visudo -c`; treat heuristic findings as review prompts, not a complete policy verdict.
