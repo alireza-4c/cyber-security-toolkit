@@ -6,7 +6,7 @@ $rows = foreach ($event in $events) {
   [xml]$xml = $event.ToXml()
   $data = @{}
   foreach ($item in $xml.Event.EventData.Data) {
-    if ($item.Name) { $data[[string]$item.Name] = [string]$item.'#text' }
+    if ($item.Name) { $data[[string]$item.Name] = [string]$item.InnerText }
   }
   [pscustomobject]@{
     TimeCreated=$event.TimeCreated.ToString('o'); EventID=$event.Id
