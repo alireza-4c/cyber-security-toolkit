@@ -52,6 +52,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
 | [Offline Web Access Log Analyzer](log-analysis-toolkit/access-log-analyzer/) | Log analysis | Reviews local Apache/Nginx combined logs for selected reconnaissance and error patterns. |
+| [Windows Authentication Event Triage](log-analysis-toolkit/windows-auth-log-triage/) | Windows / log analysis | Offline triage of exported 4624/4625/4740 Security events for failure bursts, same-source success candidates, and account lockouts. |
 
 ## Project catalog
 
@@ -103,7 +104,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
 - **System security:** Linux administration, SSH configuration review, sudoers policy review, authentication-log triage, hardening.
 - **Cloud security:** AWS IAM policy review, security-group ingress exposure, and Kubernetes workload/RBAC hardening.
-- **Log analysis:** offline web access-log parsing, HTTP status summaries, and heuristic triage.
+- **Log analysis:** offline web access-log parsing, Windows authentication-event triage, HTTP status summaries, and heuristic triage.
 - **Automation:** Python, command-line utilities, JSON, unit testing.
 - **Research:** CVE analysis, technical documentation, remediation guidance.
 
