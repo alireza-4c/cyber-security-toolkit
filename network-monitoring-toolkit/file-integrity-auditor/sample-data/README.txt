@@ -1,0 +1,1 @@
+Synthetic sample directory. Create a baseline from this directory, then edit/add/remove a file and run verify to observe the reported differences.\n
