@@ -17,6 +17,7 @@ A collection of focused utilities for network administrators, students, and auth
 | [Windows Firewall Policy Auditor](windows-firewall-policy-auditor/) | Reviews normalized Windows Firewall export for broad inbound access and RDP/SMB exposure | Offline |
 | [DHCP Snooping Auditor](dhcp-snooping-auditor/) | Reviews switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps | Offline |
 | [Zeek Connection Log Triage](zeek-conn-log-triage/) | Flags unusual destination/port fan-out and regular outbound session intervals in normalized Zeek connection CSV | Offline; local file only |
+| [File Integrity Auditor](file-integrity-auditor/) | Creates and verifies SHA-256 directory baselines; reports added, missing, and modified files | Offline; local files only |
 
 ## Recommended workflow
 1. Select the tool matching the task.
