@@ -43,6 +43,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) | Network defense | Audits a normalized Windows Defender Firewall export for broad inbound access and exposed RDP/SMB; offline and read-only. |
 | [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) | Network defense | Reviews normalized switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps; offline and read-only. |
 | [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) | Network monitoring | Reviews normalized Zeek connection CSV for unusual destination/port fan-out and regular outbound intervals; offline and read-only. |
+| [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) | Host integrity | Creates and verifies SHA-256 directory baselines; reports added, missing, and modified files; offline and read-only during verification. |
 | [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/) | Linux / SSH security | Reviews local OpenSSH authentication logs for repeated failures, invalid-user probing, and failure-plus-success source correlations; offline and read-only. |
 | [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/) | Linux security | Flags risky sudoers patterns such as NOPASSWD, disabled authentication, broad admin grants, and command wildcards; heuristic and read-only. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
@@ -70,6 +71,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) — offline review of broad inbound rules, RDP/SMB exposure, and rule scope.
 - [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) — offline review of DHCP snooping trust boundaries, uplinks, and access-port STP protections.
 - [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) — offline heuristics for connection fan-out, port diversity, and regular outbound session intervals.
+- [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) — offline SHA-256 directory baselines and change detection for added, missing, or modified files.
 
 ### Cloud security
 - [Cloud Security Toolkit](cloud-security-toolkit/)
