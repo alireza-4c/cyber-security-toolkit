@@ -45,7 +45,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) | Network monitoring | Reviews normalized Zeek connection CSV for unusual destination/port fan-out and regular outbound intervals; offline and read-only. |
 | [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) | Host integrity | Creates and verifies SHA-256 directory baselines; reports added, missing, and modified files; offline and read-only during verification. |
 | [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/) | Linux / SSH security | Reviews local OpenSSH authentication logs for repeated failures, invalid-user probing, and failure-plus-success source correlations; offline and read-only. |
-| [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/) | Linux security | Flags risky sudoers patterns such as NOPASSWD, disabled authentication, broad admin grants, and command wildcards; heuristic and read-only. |
+| [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/) | Linux security | Flags risky sudoers patterns such as NOPASSWD, disabled authentication, broad admin grants, and command wildcards; heuristic and read-only. |\n| [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) | Linux / network defense | Reviews exported nftables text for permissive base-chain policies, any-source accepts, and sensitive accepted TCP ports; offline and read-only. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/) | Cloud security | Reviews exported security-group ingress for internet-wide sources, unrestricted protocols, and sensitive public ports; offline. |
 | [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/) | Cloud-native security | Reviews Kubernetes JSON workloads for privileged containers, host namespace access, HostPath, and container hardening gaps; offline. |
@@ -85,7 +85,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [OpenSSH Server Configuration Auditor](linux-security-toolkit/ssh-config-auditor/)
 - [Systemd Service Unit Auditor](linux-security-toolkit/systemd-unit-auditor/)
 - [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/)
-- [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/)
+- [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/)\n- [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) — offline heuristic review of exported nftables rulesets for broad accepts and exposed service ports.
 
 ### Web application security
 - [Web Security Toolkit](web-security-toolkit/)
