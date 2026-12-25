@@ -1,0 +1,10 @@
+# Synthetic example only; do not load this file as a firewall policy.
+table inet filter {
+    chain input {
+        type filter hook input priority filter; policy drop;
+        iifname "lo" accept
+        ct state established,related accept
+        ip saddr 0.0.0.0/0 tcp dport 22 accept
+        tcp dport 443 accept
+    }
+}
