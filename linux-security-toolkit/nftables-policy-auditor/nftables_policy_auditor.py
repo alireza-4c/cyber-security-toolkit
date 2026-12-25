@@ -30,7 +30,7 @@ def audit(text: str) -> dict:
             ports = sorted({int(x) for x in re.findall(r"\b(22|23|3389|445|2375|3306|5432|6379|9200)\b", low)})
             names = ", ".join(f"{p}/{PORTS[p]}" for p in ports)
             if "accept" in low: add("MEDIUM", "SENSITIVE_TCP_PORT_ACCEPT", f"Rule accepts sensitive TCP service port(s): {names}; confirm trusted source ranges.")
-        if re.search(r"\b(iifname|oifname)\s+"?\*", low):
+        if re.search(r'\b(iifname|oifname)\s+"?\*', low):
             add("MEDIUM", "WILDCARD_INTERFACE", "Rule uses a wildcard interface selector; confirm the rule is not broader than intended.")
     return {"tool":"nftables-policy-auditor","mode":"offline-read-only","finding_count":len(findings),"findings":findings,
             "limitations":["Line-oriented heuristics do not evaluate full nftables semantics, includes, sets, maps, priorities, or runtime counters.","Findings are review leads, not proof of exposure; inspect the complete ruleset and host context."]}
