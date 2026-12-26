@@ -41,6 +41,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [DNS Security & Configuration Analyzer](network-monitoring-toolkit/dns-security-analyzer/) | DNS security | Reviews selected DNS records and basic SPF/DMARC presence. |
 | [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
 | [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) | Network defense | Audits a normalized Windows Defender Firewall export for broad inbound access and exposed RDP/SMB; offline and read-only. |
+| [Windows Endpoint Baseline Auditor](windows-security-toolkit/endpoint-baseline-auditor/) | Windows security | Collects selected endpoint settings read-only and evaluates SMBv1, LLMNR, RDP NLA, UAC, Defender, and firewall profiles offline. |
 | [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) | Network defense | Reviews normalized switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps; offline and read-only. |
 | [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) | Network monitoring | Reviews normalized Zeek connection CSV for unusual destination/port fan-out and regular outbound intervals; offline and read-only. |
 | [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) | Host integrity | Creates and verifies SHA-256 directory baselines; reports added, missing, and modified files; offline and read-only during verification. |
@@ -74,6 +75,10 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) — offline heuristics for connection fan-out, port diversity, and regular outbound session intervals.
 - [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) — offline SHA-256 directory baselines and change detection for added, missing, or modified files.
 
+### Windows endpoint security
+- [Windows Security Toolkit](windows-security-toolkit/)
+- [Windows Endpoint Baseline Auditor](windows-security-toolkit/endpoint-baseline-auditor/) — read-only PowerShell snapshot plus offline Python evaluation of selected Windows security controls.
+
 ### Cloud security
 - [Cloud Security Toolkit](cloud-security-toolkit/)
 - [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/)
@@ -106,7 +111,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 
 - **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, Windows Firewall policy review, DHCP snooping, switch-port hardening, monitoring.
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
-- **System security:** Linux administration, SSH configuration review, sudoers policy review, authentication-log triage, hardening.
+- **System security:** Linux administration, SSH configuration review, sudoers policy review, Windows endpoint baseline checks, authentication-log triage, hardening.
 - **Cloud security:** AWS IAM policy review, security-group ingress exposure, and Kubernetes workload/RBAC hardening.
 - **Log analysis:** offline web access-log parsing, Windows authentication-event triage, HTTP status summaries, and heuristic triage.
 - **Automation:** Python, command-line utilities, JSON, unit testing.

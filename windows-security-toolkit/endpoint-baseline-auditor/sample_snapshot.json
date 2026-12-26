@@ -1,0 +1,14 @@
+{
+  "computer_name": "WIN-LAB-01",
+  "collected_at": "2026-12-26T10:00:00Z",
+  "checks": {
+    "smb1_enabled": false,
+    "llmnr_enabled": true,
+    "rdp_nla_enabled": true,
+    "uac_enabled": true,
+    "defender_realtime_enabled": true,
+    "firewall_domain_enabled": true,
+    "firewall_private_enabled": true,
+    "firewall_public_enabled": false
+  }
+}
