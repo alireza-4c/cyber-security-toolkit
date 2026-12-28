@@ -10,7 +10,9 @@ Practical, read-only utilities for Linux administration, baseline auditing, and 
 | [Systemd Service Unit Auditor](systemd-unit-auditor/) | Reviews one local `.service` file for privilege and sandboxing gaps | Offline, read-only static analysis |
 | [SSH Authentication Log Triage](ssh-auth-log-triage/) | Flags repeated OpenSSH authentication failures and suspicious source-IP correlations | Offline, read-only log analysis |
 | [Sudoers Policy Auditor](sudoers-policy-auditor/) | Flags NOPASSWD, disabled authentication, broad admin grants, and command wildcards | Offline, heuristic, read-only |
-| [nftables Policy Auditor](nftables-policy-auditor/) | Reviews permissive base-chain policies, any-source accepts, sensitive TCP service ports, and wildcard interfaces | Offline, heuristic, read-only text analysis |\n| [Linux sysctl Baseline Auditor](sysctl-baseline-auditor/) | Checks one sysctl.conf-style file against selected kernel and IPv4 hardening expectations | Offline, read-only single-file review |
+| [nftables Policy Auditor](nftables-policy-auditor/) | Reviews permissive base-chain policies, any-source accepts, sensitive TCP service ports, and wildcard interfaces | Offline, heuristic, read-only text analysis |
+| [Linux sysctl Baseline Auditor](sysctl-baseline-auditor/) | Checks one sysctl.conf-style file against selected kernel and IPv4 hardening expectations | Offline, read-only single-file review |
+| [auditd Ruleset Auditor](auditd-ruleset-auditor/) | Reviews selected audit rule coverage for identity files, execve, time changes, and immutable mode | Offline, read-only static analysis |
 
 ## Operational principles
 
