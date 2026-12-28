@@ -47,11 +47,13 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) | Host integrity | Creates and verifies SHA-256 directory baselines; reports added, missing, and modified files; offline and read-only during verification. |
 | [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/) | Linux / SSH security | Reviews local OpenSSH authentication logs for repeated failures, invalid-user probing, and failure-plus-success source correlations; offline and read-only. |
 | [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/) | Linux security | Flags risky sudoers patterns such as NOPASSWD, disabled authentication, broad admin grants, and command wildcards; heuristic and read-only. |
-| [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) | Linux / network defense | Reviews exported nftables text for permissive base-chain policies, any-source accepts, and sensitive accepted TCP ports; offline and read-only. |\n| [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) | Linux hardening | Checks one sysctl.conf-style file for selected kernel and IPv4 hardening gaps; offline, read-only, and heuristic. |
+| [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) | Linux / network defense | Reviews exported nftables text for permissive base-chain policies, any-source accepts, and sensitive accepted TCP ports; offline and read-only. |
+| [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) | Linux hardening | Checks one sysctl.conf-style file for selected kernel and IPv4 hardening gaps; offline, read-only, and heuristic. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/) | Cloud security | Reviews exported security-group ingress for internet-wide sources, unrestricted protocols, and sensitive public ports; offline. |
 | [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/) | Cloud-native security | Reviews Kubernetes JSON workloads for privileged containers, host namespace access, HostPath, and container hardening gaps; offline. |
-| [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/) | Cloud-native security | Reviews Kubernetes RBAC JSON for wildcard permissions, cluster-admin bindings, and broad system groups; offline. |\n| [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) | Cloud security | Reviews exported S3 bucket policies for public principals and checks all four Public Access Block settings; offline and read-only. |
+| [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/) | Cloud-native security | Reviews Kubernetes RBAC JSON for wildcard permissions, cluster-admin bindings, and broad system groups; offline. |
+| [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) | Cloud security | Reviews exported S3 bucket policies for public principals and checks all four Public Access Block settings; offline and read-only. |
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
 | [Offline Web Access Log Analyzer](log-analysis-toolkit/access-log-analyzer/) | Log analysis | Reviews local Apache/Nginx combined logs for selected reconnaissance and error patterns. |
@@ -84,7 +86,8 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/)
 - [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/)
 - [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/)
-- [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) — offline review of exported S3 bucket policies for public principals and Public Access Block settings.\n- [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/)
+- [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) — offline review of exported S3 bucket policies for public principals and Public Access Block settings.
+- [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/)
 
 ### Linux security and hardening
 - [Linux Security Toolkit](linux-security-toolkit/)
@@ -92,7 +95,8 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Systemd Service Unit Auditor](linux-security-toolkit/systemd-unit-auditor/)
 - [SSH Authentication Log Triage](linux-security-toolkit/ssh-auth-log-triage/)
 - [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/)
-- [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) — offline heuristic review of exported nftables rulesets for broad accepts and exposed service ports.\n- [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) — offline review of one sysctl.conf-style file for selected kernel/network hardening settings.
+- [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) — offline heuristic review of exported nftables rulesets for broad accepts and exposed service ports.
+- [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) — offline review of one sysctl.conf-style file for selected kernel/network hardening settings.
 
 ### Web application security
 - [Web Security Toolkit](web-security-toolkit/)
