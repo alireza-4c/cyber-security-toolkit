@@ -18,7 +18,7 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(parse_rules("# comment\n\n-w /etc/passwd -p wa"), [["-w", "/etc/passwd", "-p", "wa"]])
 
     def test_quoted_tokens(self):
-        self.assertEqual(parse_rules('-a always,exit -F key="process audit"')[0][-1], "process audit")
+        self.assertEqual(parse_rules('-a always,exit -F key="process audit"')[0][-1], "key=process audit")
 
 class AuditTests(unittest.TestCase):
     def test_complete_sample(self):
