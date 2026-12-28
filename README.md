@@ -51,7 +51,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/) | Cloud security | Reviews exported security-group ingress for internet-wide sources, unrestricted protocols, and sensitive public ports; offline. |
 | [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/) | Cloud-native security | Reviews Kubernetes JSON workloads for privileged containers, host namespace access, HostPath, and container hardening gaps; offline. |
-| [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/) | Cloud-native security | Reviews Kubernetes RBAC JSON for wildcard permissions, cluster-admin bindings, and broad system groups; offline. |
+| [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/) | Cloud-native security | Reviews Kubernetes RBAC JSON for wildcard permissions, cluster-admin bindings, and broad system groups; offline. |\n| [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) | Cloud security | Reviews exported S3 bucket policies for public principals and checks all four Public Access Block settings; offline and read-only. |
 | [OpenSSH Configuration Auditor](linux-security-toolkit/ssh-config-auditor/) | Linux security | Performs read-only baseline checks on an sshd configuration file. |
 | [HTTP Security Header Audit](web-security-toolkit/http-header-audit/) | Web security | Passively checks one URL for common HTTP security headers and cookie attributes. |
 | [Offline Web Access Log Analyzer](log-analysis-toolkit/access-log-analyzer/) | Log analysis | Reviews local Apache/Nginx combined logs for selected reconnaissance and error patterns. |
@@ -84,7 +84,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/)
 - [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/)
 - [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/)
-- [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/)
+- [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) — offline review of exported S3 bucket policies for public principals and Public Access Block settings.\n- [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/)
 
 ### Linux security and hardening
 - [Linux Security Toolkit](linux-security-toolkit/)
