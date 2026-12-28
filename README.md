@@ -49,6 +49,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/) | Linux security | Flags risky sudoers patterns such as NOPASSWD, disabled authentication, broad admin grants, and command wildcards; heuristic and read-only. |
 | [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) | Linux / network defense | Reviews exported nftables text for permissive base-chain policies, any-source accepts, and sensitive accepted TCP ports; offline and read-only. |
 | [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) | Linux hardening | Checks one sysctl.conf-style file for selected kernel and IPv4 hardening gaps; offline, read-only, and heuristic. |
+| [Linux auditd Ruleset Auditor](linux-security-toolkit/auditd-ruleset-auditor/) | Linux auditing | Reviews exported auditd rules for selected identity-file watches, execve, time-change coverage, and immutable mode; offline and read-only. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/) | Cloud security | Reviews exported security-group ingress for internet-wide sources, unrestricted protocols, and sensitive public ports; offline. |
 | [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/) | Cloud-native security | Reviews Kubernetes JSON workloads for privileged containers, host namespace access, HostPath, and container hardening gaps; offline. |
@@ -97,6 +98,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Sudoers Policy Auditor](linux-security-toolkit/sudoers-policy-auditor/)
 - [nftables Policy Auditor](linux-security-toolkit/nftables-policy-auditor/) — offline heuristic review of exported nftables rulesets for broad accepts and exposed service ports.
 - [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) — offline review of one sysctl.conf-style file for selected kernel/network hardening settings.
+- [Linux auditd Ruleset Auditor](linux-security-toolkit/auditd-ruleset-auditor/) — offline review of exported auditd rules for selected file watches, execve, time-change syscalls, and immutable mode.
 
 ### Web application security
 - [Web Security Toolkit](web-security-toolkit/)
@@ -115,7 +117,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 
 - **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, Windows Firewall policy review, DHCP snooping, switch-port hardening, monitoring.
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
-- **System security:** Linux administration, SSH configuration review, sudoers policy review, Windows endpoint baseline checks, authentication-log triage, hardening.
+- **System security:** Linux administration, SSH configuration review, sudoers policy review, Windows endpoint baseline checks, authentication-log triage, auditd ruleset review, hardening.
 - **Cloud security:** AWS IAM policy review, security-group ingress exposure, and Kubernetes workload/RBAC hardening.
 - **Log analysis:** offline web access-log parsing, Windows authentication-event triage, HTTP status summaries, and heuristic triage.
 - **Automation:** Python, command-line utilities, JSON, unit testing.
