@@ -1,0 +1,10 @@
+# Example baseline only; validate for your distribution and policy.
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/sudoers -p wa -k scope
+-w /etc/ssh/sshd_config -p wa -k sshd
+-a always,exit -F arch=b64 -S execve -k exec
+-a always,exit -F arch=b64 -S adjtimex,settimeofday,clock_settime -k time-change
+-e 2
