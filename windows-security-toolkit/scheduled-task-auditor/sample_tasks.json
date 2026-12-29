@@ -1,0 +1,7 @@
+{
+  "tasks": [
+    {"name":"\\Microsoft\\Updater","enabled":true,"principal":"SYSTEM","actions":[{"command":"powershell.exe","arguments":"-NoProfile -EncodedCommand QQ=="}]},
+    {"name":"\\Backup\\Daily","enabled":true,"principal":"BACKUP_USER","actions":[{"command":"C:/Program Files/Backup/backup.exe","arguments":"--daily"}]},
+    {"name":"\\Legacy\\RemoteJob","enabled":true,"principal":"SYSTEM","actions":[{"command":"C:/Tools/agent.exe","arguments":"--source https://updates.example.invalid/agent"}]}
+  ]
+}
