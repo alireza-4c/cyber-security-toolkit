@@ -42,6 +42,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Cisco ACL Policy Auditor](network-monitoring-toolkit/acl-policy-auditor/) | Network defense | Reviews a local Cisco IOS-style IPv4 ACL export for broad permits and risky management services. |
 | [Windows Firewall Policy Auditor](network-monitoring-toolkit/windows-firewall-policy-auditor/) | Network defense | Audits a normalized Windows Defender Firewall export for broad inbound access and exposed RDP/SMB; offline and read-only. |
 | [Windows Endpoint Baseline Auditor](windows-security-toolkit/endpoint-baseline-auditor/) | Windows security | Collects selected endpoint settings read-only and evaluates SMBv1, LLMNR, RDP NLA, UAC, Defender, and firewall profiles offline. |
+| [Windows Scheduled Task Auditor](windows-security-toolkit/scheduled-task-auditor/) | Windows security | Triage of normalized scheduled-task exports for script-capable actions, remote references, encoded PowerShell, and SYSTEM-privileged script tasks; offline and read-only. |
 | [DHCP Snooping Auditor](network-monitoring-toolkit/dhcp-snooping-auditor/) | Network defense | Reviews normalized switch-port data for DHCP snooping trust-boundary and edge-port hardening gaps; offline and read-only. |
 | [Zeek Connection Log Triage](network-monitoring-toolkit/zeek-conn-log-triage/) | Network monitoring | Reviews normalized Zeek connection CSV for unusual destination/port fan-out and regular outbound intervals; offline and read-only. |
 | [File Integrity Auditor](network-monitoring-toolkit/file-integrity-auditor/) | Host integrity | Creates and verifies SHA-256 directory baselines; reports added, missing, and modified files; offline and read-only during verification. |
@@ -81,6 +82,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 ### Windows endpoint security
 - [Windows Security Toolkit](windows-security-toolkit/)
 - [Windows Endpoint Baseline Auditor](windows-security-toolkit/endpoint-baseline-auditor/) — read-only PowerShell snapshot plus offline Python evaluation of selected Windows security controls.
+- [Windows Scheduled Task Auditor](windows-security-toolkit/scheduled-task-auditor/) — offline triage of normalized Task Scheduler exports for suspicious execution patterns.
 
 ### Cloud security
 - [Cloud Security Toolkit](cloud-security-toolkit/)
@@ -117,7 +119,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 
 - **Network security:** TCP/IP, DNS, TLS, subnetting, network diagnostics, access-control lists, Windows Firewall policy review, DHCP snooping, switch-port hardening, monitoring.
 - **Web security:** HTTP, security headers, web application testing, vulnerability analysis.
-- **System security:** Linux administration, SSH configuration review, sudoers policy review, Windows endpoint baseline checks, authentication-log triage, auditd ruleset review, hardening.
+- **System security:** Linux administration, SSH configuration review, sudoers policy review, Windows endpoint baseline checks, scheduled-task review, authentication-log triage, auditd ruleset review, hardening.
 - **Cloud security:** AWS IAM policy review, security-group ingress exposure, and Kubernetes workload/RBAC hardening.
 - **Log analysis:** offline web access-log parsing, Windows authentication-event triage, HTTP status summaries, and heuristic triage.
 - **Automation:** Python, command-line utilities, JSON, unit testing.
