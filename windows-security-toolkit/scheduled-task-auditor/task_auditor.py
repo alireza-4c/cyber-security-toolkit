@@ -25,16 +25,16 @@ def audit(document):
             if not isinstance(action, dict):
                 raise ValueError(f"task {name}: each action must be an object")
             command = str(action.get("command", "")).strip()
-            exe = Path(command.replace("\\\\", "/").replace("\\\\", "/")).name.lower()
+            exe = Path(command.replace("\\", "/")).name.lower()
             args = str(action.get("arguments", ""))
             if exe in RISKY:
                 findings.append({"severity":"medium","task":name,"rule":"SCRIPT_OR_LOLBIN_ACTION","detail":f"Enabled task launches {exe}; review command and arguments."})
-            if any(token in (command + " " + args).lower() for token in ("http://", "https://", "\\\\\\\\")):
+            if any(token in (command + " " + args).lower() for token in ("http://", "https://", "\\\\")):
                 findings.append({"severity":"medium","task":name,"rule":"REMOTE_OR_NETWORK_REFERENCE","detail":"Enabled task references a URL or UNC path; verify origin and integrity."})
             if "-encodedcommand" in args.lower() or "-enc " in args.lower():
                 findings.append({"severity":"high","task":name,"rule":"ENCODED_POWERSHELL_ARGUMENT","detail":"Enabled task contains an encoded PowerShell argument; review it offline."})
         principal = str(task.get("principal", "")).upper()
-        if principal in {"SYSTEM", "S-1-5-18"} and any(Path(str(a.get("command","")).replace("\\\\","/")).name.lower() in {"powershell.exe","pwsh.exe","cmd.exe"} for a in actions):
+        if principal in {"SYSTEM", "S-1-5-18"} and any(Path(str(a.get("command","")).replace("\\","/")).name.lower() in {"powershell.exe","pwsh.exe","cmd.exe"} for a in actions):
             findings.append({"severity":"medium","task":name,"rule":"HIGH_PRIVILEGE_SCRIPT_TASK","detail":"Enabled script-capable task runs as SYSTEM; verify necessity and task/file ACLs."})
     return {"tasks_reviewed":len(document["tasks"]),"finding_count":len(findings),"findings":findings}
 
