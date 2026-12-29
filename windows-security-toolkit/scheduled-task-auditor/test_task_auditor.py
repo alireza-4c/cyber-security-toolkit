@@ -11,6 +11,12 @@ class TaskAuditorTests(unittest.TestCase):
     def test_network_reference(self):
         r=audit({"tasks":[{"name":"Remote","enabled":True,"actions":[{"command":"C:/tools/agent.exe","arguments":"https://example.invalid/a"}]}]})
         self.assertEqual(r["findings"][0]["rule"],"REMOTE_OR_NETWORK_REFERENCE")
+    def test_unc_reference(self):
+        r=audit({"tasks":[{"name":"Remote","enabled":True,"actions":[{"command":r"\\\\server\\share\\agent.exe"}]}]})
+        self.assertIn("REMOTE_OR_NETWORK_REFERENCE",[x["rule"] for x in r["findings"]])
+    def test_windows_path_basename(self):
+        r=audit({"tasks":[{"name":"Shell","enabled":True,"actions":[{"command":r"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"}]}]})
+        self.assertIn("SCRIPT_OR_LOLBIN_ACTION",[x["rule"] for x in r["findings"]])
     def test_disabled_task_ignored(self):
         self.assertEqual(audit({"tasks":[{"name":"Off","enabled":False,"actions":[{"command":"powershell.exe"}]}]})["finding_count"],0)
     def test_clean_task(self):
