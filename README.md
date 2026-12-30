@@ -91,6 +91,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/)
 - [S3 Public Access Auditor](cloud-security-toolkit/s3-public-access-auditor/) — offline review of exported S3 bucket policies for public principals and Public Access Block settings.
 - [Kubernetes RBAC Auditor](cloud-security-toolkit/kubernetes-rbac-auditor/)
+- [Kubernetes NetworkPolicy Auditor](cloud-security-toolkit/kubernetes-networkpolicy-auditor/) — offline review of Kubernetes NetworkPolicy JSON for broad peers, all-address CIDRs, unrestricted ports, and default-deny policy signals.
 
 ### Linux security and hardening
 - [Linux Security Toolkit](linux-security-toolkit/)
