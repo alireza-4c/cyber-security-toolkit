@@ -17,7 +17,7 @@ RISKY = {
  "cap_fowner": ("medium", "Can bypass ownership checks for selected file operations."),
  "cap_setfcap": ("high", "Can set file capabilities on executables."),
 }
-LINE = re.compile(r"^(?P<path>.+?)\\s+(?P<caps>cap_[a-z0-9_,=+ep-]+(?:\\s+cap_[a-z0-9_,=+ep-]+)*)$", re.I)
+LINE = re.compile(r"^(?P<path>.+?)\s+(?P<caps>cap_[a-z0-9_,=+ep-]+(?:\s+cap_[a-z0-9_,=+ep-]+)*)\s*$", re.I)
 
 def analyze(text):
     findings, parsed, ignored = [], 0, 0
