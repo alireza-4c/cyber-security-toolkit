@@ -15,7 +15,7 @@ class CapabilityAuditorTests(unittest.TestCase):
         self.assertEqual(analyze("/usr/bin/web cap_net_bind_service=ep")["findings"], [])
 
     def test_ignores_comments_and_blank_lines(self):
-        r = analyze("# comment\\n\\n/usr/bin/a cap_sys_admin=ep")
+        r = analyze("# comment\n\n/usr/bin/a cap_sys_admin=ep")
         self.assertEqual(r["summary"]["parsed_entries"], 1)
 
     def test_counts_unparsed_lines(self):
