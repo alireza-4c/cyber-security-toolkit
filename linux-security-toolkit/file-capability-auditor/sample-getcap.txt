@@ -1,0 +1,4 @@
+/usr/bin/ping cap_net_raw=ep
+/usr/bin/example-helper cap_setuid,cap_setgid=ep
+/usr/bin/netdiag cap_net_admin,cap_net_raw=ep
+/usr/bin/webserver cap_net_bind_service=ep
