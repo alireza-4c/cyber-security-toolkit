@@ -109,6 +109,11 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Web Security Toolkit](web-security-toolkit/)
 - [HTTP Security Header Audit](web-security-toolkit/http-header-audit/)
 
+### Supply-chain and CI/CD security
+
+- [Supply Chain Security Toolkit](supply-chain-security-toolkit/)
+- [GitHub Actions Hardening Auditor](supply-chain-security-toolkit/github-actions-hardening-auditor/) — offline, read-only heuristic checks for risky workflow triggers, token permissions, unpinned actions, and credential persistence.
+
 ### Vulnerability research and CVE analysis
 - [CVE Reports](cve-reports/)
 
