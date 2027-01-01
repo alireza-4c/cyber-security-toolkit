@@ -1,0 +1,12 @@
+name: Example CI
+on:
+  pull_request_target:
+    branches: [main]
+permissions: write-all
+jobs:
+  build:
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: echo "${{ github.event.issue.title }}"
