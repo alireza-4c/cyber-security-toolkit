@@ -23,3 +23,5 @@ Practical, read-only utilities for Linux administration, baseline auditing, and 
 - Validate SSH syntax with `sshd -t`; validate unit files with `systemd-analyze verify` and inspect effective settings on the target host.
 - Validate sudoers syntax with `visudo -c`; treat heuristic findings as review prompts, not a complete policy verdict.
 - File-capability findings are review prompts; confirm ownership, package provenance, file mode, and service context before remediation.
+
+| [Mount Hardening Auditor](mount-hardening-auditor/) | Reviews exported `findmnt` JSON for missing nodev, nosuid, and noexec on selected temporary mounts; offline and read-only |
