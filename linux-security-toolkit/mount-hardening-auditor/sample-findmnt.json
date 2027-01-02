@@ -1,0 +1,8 @@
+{
+  "filesystems": [
+    {"target": "/", "source": "/dev/vda1", "fstype": "ext4", "options": "rw,relatime"},
+    {"target": "/tmp", "source": "tmpfs", "fstype": "tmpfs", "options": "rw,nosuid,nodev,relatime"},
+    {"target": "/var/tmp", "source": "tmpfs", "fstype": "tmpfs", "options": "rw,relatime"},
+    {"target": "/dev/shm", "source": "tmpfs", "fstype": "tmpfs", "options": "rw,nodev,nosuid,noexec,relatime"}
+  ]
+}
