@@ -52,6 +52,7 @@ The goal is practical security engineering: small tools that solve a clearly def
 | [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) | Linux hardening | Checks one sysctl.conf-style file for selected kernel and IPv4 hardening gaps; offline, read-only, and heuristic. |
 | [Linux auditd Ruleset Auditor](linux-security-toolkit/auditd-ruleset-auditor/) | Linux auditing | Reviews exported auditd rules for selected identity-file watches, execve, time-change coverage, and immutable mode; offline and read-only. |
 | [Linux File Capability Auditor](linux-security-toolkit/file-capability-auditor/) | Linux security | Reviews exported `getcap -r` output for selected high-impact file capabilities; offline and read-only. |
+| [Linux Mount Hardening Auditor](linux-security-toolkit/mount-hardening-auditor/) | Linux hardening | Reviews exported `findmnt` JSON for missing `nodev`, `nosuid`, and `noexec` on selected temporary mounts; offline and read-only. |
 | [AWS IAM Policy Auditor](cloud-security-toolkit/iam-policy-auditor/) | Cloud security | Audits local IAM policy JSON for broad Allow permissions and wildcard principals; works offline. |
 | [AWS Security Group Auditor](cloud-security-toolkit/security-group-auditor/) | Cloud security | Reviews exported security-group ingress for internet-wide sources, unrestricted protocols, and sensitive public ports; offline. |
 | [Kubernetes Manifest Security Auditor](cloud-security-toolkit/kubernetes-manifest-auditor/) | Cloud-native security | Reviews Kubernetes JSON workloads for privileged containers, host namespace access, HostPath, and container hardening gaps; offline. |
@@ -104,6 +105,7 @@ Tools for network diagnostics, protocol configuration review, subnet planning, a
 - [Linux sysctl Baseline Auditor](linux-security-toolkit/sysctl-baseline-auditor/) — offline review of one sysctl.conf-style file for selected kernel/network hardening settings.
 - [Linux auditd Ruleset Auditor](linux-security-toolkit/auditd-ruleset-auditor/) — offline review of exported auditd rules for selected file watches, execve, time-change syscalls, and immutable mode.
 - [Linux File Capability Auditor](linux-security-toolkit/file-capability-auditor/) — offline triage of exported `getcap -r` output for selected high-impact file capabilities.
+- [Linux Mount Hardening Auditor](linux-security-toolkit/mount-hardening-auditor/) — offline review of `findmnt` JSON for missing `nodev`, `nosuid`, and `noexec` on selected temporary mounts.
 
 ### Web application security
 - [Web Security Toolkit](web-security-toolkit/)
